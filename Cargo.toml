@@ -1,0 +1,8 @@
+[package]
+name = "rust_web_app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+yew = { version = "0.21", features = ["csr"] }
+stylist = { version = "0.13", features = ["yew"] }
