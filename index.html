@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Mini Portfolio using Rust</title>
+<link rel="modulepreload" href="/Rust-simple-web-app/rust_web_app-3246f27ed5c8561a.js" crossorigin="anonymous" integrity="sha384-GNmvOhnEk3N3DtxBxlc9qKwXQPDwy0aGoj4IX1snpOb4/Rk2oLVObGjpx7vLvhSh"><link rel="preload" href="/Rust-simple-web-app/rust_web_app-3246f27ed5c8561a_bg.wasm" crossorigin="anonymous" integrity="sha384-G/owr4CSdOLU5gB50IamhLCjDjklNiTvBgSjU+kWt5jNdt+jAdxH64iiE5vx+7vN" as="fetch" type="application/wasm"></head>
+<body>
+    <div id="root"></div>
+
+<script type="module">
+import init, * as bindings from '/Rust-simple-web-app/rust_web_app-3246f27ed5c8561a.js';
+const wasm = await init({ module_or_path: '/Rust-simple-web-app/rust_web_app-3246f27ed5c8561a_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script></body>
+</html>
